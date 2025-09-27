@@ -1,0 +1,151 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-size: 10px;
+    
+}
+:root{
+    --red: hsl(0, 78%, 62%);
+    --cyan: hsl(180, 62%, 55%);
+    --orange: hsl(34, 97%, 64%);
+    --blue: hsl(212, 86%, 64%);
+    --grey-500: hsl(234, 12%, 34%);
+    --grey-400: hsl(212, 6%, 44%);
+    --white: hsl(0, 0%, 100%);
+}
+@media (min-width:768px){
+    .main{
+       width: 100% !important;
+     max-width: 70rem !important;
+     margin: 0 auto !important;
+    }
+    .container-header{
+        margin: auto;
+        max-width: 80%;
+    }
+    .container-header h1{
+        display: grid;
+        text-align: center !important;
+        font-size: 3rem !important;
+    }
+    .bold-text{
+        font-size: 2.8rem !important;
+        font-weight: 500 !important;
+    }
+     .container-header p{
+        font-size: 1.5rem !important;
+     }
+    /* media Card */
+    .container{
+        width: 100%;
+        max-width: 90rem;
+        margin: 0 -15rem;
+        display: grid;
+        grid-template-columns: 1fr 1fr 1fr;
+        grid-template-rows: auto auto;
+        gap: 2rem;
+        justify-items: center;
+    }
+    .card{
+        width: 30rem !important;
+        padding: 2rem !important;
+    }
+    .card h3{
+        font-size: 1.5rem !important;
+    }
+    .card span{
+        font-size: 1.4rem !important;
+    }
+    .first-card{
+         grid-column: 1; 
+        grid-row: 1 / span 2; 
+        align-self: center;
+    }
+    .sc-card{
+         grid-column: 2;
+         grid-row: 1;
+    }
+    .th-card{
+        grid-column: 2;
+        grid-row: 2;
+    }
+    .fv-card{
+          grid-column: 3; 
+        grid-row: 1 / span 2; 
+        align-self: center;
+    }
+}
+body{
+    background-color: var(--white) ;
+    font-family: 'Poppins', 'sans-serif';
+    font-weight: 300;
+}
+
+main{
+    
+    width: 144rem;
+    height: auto;
+    max-width: 45%;
+    margin: 30px auto;
+    display: grid;
+    gap: 2rem;
+    padding:1rem 2rem 0 2rem;
+}
+.container-header{
+    display: grid;
+    gap:1rem;
+    text-align: center;
+}
+.container-header h1{
+    font-size: 1.7rem;  
+    font-weight: 300;
+}
+.container-header p{
+    font-size: 1rem;
+}
+
+/* Card css */
+.container{
+    
+    display: grid;
+    gap: 3rem
+}
+.card{
+    width: 100%;
+    height: auto;
+    background-color: #FFFFFF;
+    padding: 2rem;
+    border-radius: 0.2rem;
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+   
+    
+}
+.card h3{
+    font-size: 1.3rem;
+    padding-bottom: 0.3rem;
+}
+.card img{
+    display: flex;
+     align-self: flex-end;
+    width: 4rem;
+}
+.first-card{
+    box-shadow: 0px -2px var(--cyan),
+    1px 1px 10px 1px rgb(189, 189, 189);
+}
+.sc-card{
+     box-shadow: 0px -2px var(--red),
+    1px 1px 10px 1px rgb(189, 189, 189);
+}
+
+.th-card{
+      box-shadow: 0px -2px var(--orange),
+    1px 1px 10px 1px rgb(189, 189, 189);
+}
+.fv-card{
+      box-shadow: 0px -2px var(--blue),
+    1px 1px 10px 1px rgb(189, 189, 189);
+}
